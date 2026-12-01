@@ -1,0 +1,18 @@
+{
+  "name": "مدرسة وروضة دار العلم الخاصة",
+  "short_name": "دار العلم",
+  "description": "منصة مدرسة وروضة دار العلم الخاصة - معاينة مجانية",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f3d2e",
+  "theme_color": "#0f3d2e",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "img-u7533498844776128801-1.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
